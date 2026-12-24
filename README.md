@@ -69,11 +69,11 @@ X baru = Semester 9
 Hasil perhitungan:
 
 $$
-b_1 \approx 0.042619
+b_1 \approx 0.0738095238095238
 $$
 
 $$
-b_0 \approx 3.158214
+b_0 \approx 3.017857142857142
 $$
 
 Maka:
@@ -83,5 +83,5 @@ $$
 $$
 
 $$
-\boxed{\hat{Y} \approx 3.54}
+\boxed{\hat{Y} \approx 3.68}
 $$
